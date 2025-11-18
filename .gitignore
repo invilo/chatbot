@@ -1,0 +1,24 @@
+# Não subir chaves secretas
+.env
+
+# Não subir cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Não subir ambientes virtuais
+venv/
+env/
+.venv/
+
+# Não subir arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Não subir notebooks temporários
+.ipynb_checkpoints/
+
+# Não subir PDFs pessoais
+*.pdf
